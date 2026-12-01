@@ -134,12 +134,7 @@ export default function CekKuitansiPage() {
           Kembali ke Login
         </Link>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.4 }}
-          className="rounded-xl bg-black/70 p-8 text-white shadow-2xl ring-1 ring-white/10 backdrop-blur"
-        >
+        <div className="animate-fade-up rounded-xl bg-black/70 p-8 text-white shadow-2xl ring-1 ring-white/10 backdrop-blur">
           <div className="mb-6 text-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -302,7 +297,7 @@ export default function CekKuitansiPage() {
               </motion.div>
             )}
           </AnimatePresence>
-        </motion.div>
+        </div>
       </div>
     </div>
   );

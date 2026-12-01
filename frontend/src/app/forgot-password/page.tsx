@@ -38,12 +38,7 @@ export default function ForgotPasswordPage() {
       className="flex flex-1 items-center justify-center bg-teal-700 bg-cover bg-center px-4 py-12"
       style={{ backgroundImage: `url(${API_URL}/vendor/lakers/img/bg-suratjaminan.jpg)` }}
     >
-      <motion.div
-        initial={{ opacity: 0, y: 24, scale: 0.97 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        transition={{ duration: 0.45, ease: "easeOut" }}
-        className="w-full max-w-sm rounded-xl bg-black/70 p-8 text-white shadow-2xl ring-1 ring-white/10 backdrop-blur"
-      >
+      <div className="animate-fade-up w-full max-w-sm rounded-xl bg-black/70 p-8 text-white shadow-2xl ring-1 ring-white/10 backdrop-blur">
         <div className="mb-6 text-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -98,7 +93,7 @@ export default function ForgotPasswordPage() {
           <ArrowLeft size={15} />
           Kembali ke Login
         </Link>
-      </motion.div>
+      </div>
     </div>
   );
 }
